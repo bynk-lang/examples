@@ -4,7 +4,11 @@ version = 1
 
 [environments.default.workers.examples-index]
 deployed = true
+consumes = []
 
 [environments.default.workers.examples-index.contracts]
 
 [environments.default.workers.examples-index.expects]
+
+[environments.default.agent_jurisdictions.examples-index]
+Index = "none"
