@@ -32,8 +32,100 @@ kind = "Cache"
 type = "String, {listings: List[{bynk_version: String, description: String, kind: String, repo: String, run_url: String, status: String}], refreshed_at_ms: Int}"
 refinement = 'String, {listings: List[{bynk_version: String, description: String, kind: String where Matches("example|action|app|book"), repo: String where Matches("[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?/[A-Za-z0-9._-]+"), run_url: String, status: String}], refreshed_at_ms: Int}'
 
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#0"
+type = "String"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1"
+type = "{}"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1.listings"
+type = "List"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1.listings[]"
+type = "{}"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1.listings[].bynk_version"
+type = "String"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1.listings[].description"
+type = "String"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1.listings[].kind"
+type = "String"
+refinement = 'String where Matches("example|action|app|book")'
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1.listings[].repo"
+type = "String"
+refinement = 'String where Matches("[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?/[A-Za-z0-9._-]+")'
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1.listings[].run_url"
+type = "String"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1.listings[].status"
+type = "String"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "fresh#1.refreshed_at_ms"
+type = "Int"
+
 [[agents."examples.index.Index".shapes.fields]]
 name = "lastGood"
 kind = "Cell"
 type = "Option[{listings: List[{bynk_version: String, description: String, kind: String, repo: String, run_url: String, status: String}], refreshed_at_ms: Int}]"
 refinement = 'Option[{listings: List[{bynk_version: String, description: String, kind: String where Matches("example|action|app|book"), repo: String where Matches("[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?/[A-Za-z0-9._-]+"), run_url: String, status: String}], refreshed_at_ms: Int}]'
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood"
+type = "Option"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?"
+type = "{}"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?.listings"
+type = "List"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?.listings[]"
+type = "{}"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?.listings[].bynk_version"
+type = "String"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?.listings[].description"
+type = "String"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?.listings[].kind"
+type = "String"
+refinement = 'String where Matches("example|action|app|book")'
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?.listings[].repo"
+type = "String"
+refinement = 'String where Matches("[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?/[A-Za-z0-9._-]+")'
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?.listings[].run_url"
+type = "String"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?.listings[].status"
+type = "String"
+
+[[agents."examples.index.Index".shapes.fields.paths]]
+path = "lastGood?.refreshed_at_ms"
+type = "Int"
