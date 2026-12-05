@@ -10,5 +10,7 @@ consumes = []
 
 [environments.default.workers.examples-index.expects]
 
+[environments.default.event_routes.examples-index]
+
 [environments.default.agent_jurisdictions.examples-index]
 Index = "none"
