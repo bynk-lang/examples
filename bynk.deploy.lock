@@ -5,7 +5,7 @@ version = 1
 [environments.default.workers.examples-index]
 deployed = true
 consumes = []
-build = "w6cef88718997a0c"
+build = "w5bc60adf9d7bf21"
 account = "0d0f8e1896ef6130b4c8d26b86349332"
 
 [environments.default.workers.examples-index.contracts]
